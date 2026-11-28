@@ -1,9 +1,9 @@
 {
   "generated": "28 Nov 2026",
-  "contributions": 7005,
-  "contributions_this_year": 5992,
-  "commits": 4497,
-  "prs": 485,
+  "contributions": 7041,
+  "contributions_this_year": 6028,
+  "commits": 4525,
+  "prs": 493,
   "private_repos": 94,
   "public_repos": 6,
   "since": 2023,
@@ -11,7 +11,7 @@
   "languages": [
     [
       "PHP",
-      378076690
+      378101517
     ],
     [
       "JavaScript",
@@ -19,7 +19,7 @@
     ],
     [
       "Blade",
-      114524414
+      114526783
     ],
     [
       "CSS",
@@ -27,7 +27,7 @@
     ],
     [
       "Dart",
-      31017102
+      31030481
     ],
     [
       "TypeScript",
@@ -94,7 +94,7 @@
     "2023": 103,
     "2024": 345,
     "2025": 565,
-    "2026": 5992
+    "2026": 6028
   },
   "recent_days": [
     [
@@ -431,7 +431,7 @@
     ],
     [
       "2026-10-23",
-      42
+      44
     ],
     [
       "2026-10-24",
@@ -479,7 +479,7 @@
     ],
     [
       "2026-11-04",
-      81
+      94
     ],
     [
       "2026-11-05",
@@ -575,15 +575,15 @@
     ],
     [
       "2026-11-28",
-      0
+      21
     ]
   ],
-  "current_streak": 6,
+  "current_streak": 7,
   "current_streak_from": "2026-11-22",
   "longest_streak": 63,
   "longest_from": "2026-06-14",
   "longest_to": "2026-08-15",
-  "active_days": 913,
+  "active_days": 914,
   "tracked_days": 1428,
   "best_day": 220,
   "first_day": "2023-01-01"
