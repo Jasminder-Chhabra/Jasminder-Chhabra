@@ -1,5 +1,5 @@
 {
-  "generated": "29 Nov 2026",
+  "generated": "30 Nov 2026",
   "contributions": 7041,
   "contributions_this_year": 6028,
   "commits": 4525,
@@ -97,10 +97,6 @@
     "2026": 6028
   },
   "recent_days": [
-    [
-      "2026-08-02",
-      3
-    ],
     [
       "2026-08-03",
       11
@@ -576,15 +572,19 @@
     [
       "2026-11-29",
       0
+    ],
+    [
+      "2026-11-30",
+      0
     ]
   ],
-  "current_streak": 7,
-  "current_streak_from": "2026-11-22",
+  "current_streak": 0,
+  "current_streak_from": null,
   "longest_streak": 63,
   "longest_from": "2026-06-14",
   "longest_to": "2026-08-15",
   "active_days": 914,
-  "tracked_days": 1429,
+  "tracked_days": 1430,
   "best_day": 220,
   "first_day": "2023-01-01"
 }
