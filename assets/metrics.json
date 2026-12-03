@@ -7,15 +7,15 @@
   "private_repos": 94,
   "public_repos": 6,
   "since": 2023,
-  "code_bytes": 840165053,
+  "code_bytes": 840176889,
   "languages": [
     [
       "PHP",
-      378198415
+      378206989
     ],
     [
       "JavaScript",
-      214696952
+      214700214
     ],
     [
       "Blade",
