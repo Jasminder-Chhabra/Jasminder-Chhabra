@@ -1,21 +1,21 @@
 {
   "generated": "17 Dec 2026",
-  "contributions": 7406,
-  "contributions_this_year": 6393,
-  "commits": 4866,
+  "contributions": 7494,
+  "contributions_this_year": 6481,
+  "commits": 4954,
   "prs": 504,
   "private_repos": 94,
   "public_repos": 6,
   "since": 2023,
-  "code_bytes": 846216017,
+  "code_bytes": 847179944,
   "languages": [
     [
       "PHP",
-      380041798
+      380570973
     ],
     [
       "JavaScript",
-      213322518
+      213387749
     ],
     [
       "Blade",
@@ -23,11 +23,11 @@
     ],
     [
       "CSS",
-      54735628
+      54799153
     ],
     [
       "Dart",
-      34166448
+      34472444
     ],
     [
       "HTML",
@@ -94,7 +94,7 @@
     "2023": 103,
     "2024": 345,
     "2025": 565,
-    "2026": 6393
+    "2026": 6481
   },
   "recent_days": [
     [
@@ -575,7 +575,7 @@
     ],
     [
       "2026-12-17",
-      46
+      134
     ]
   ],
   "current_streak": 5,
