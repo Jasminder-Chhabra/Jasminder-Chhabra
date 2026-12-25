@@ -19,14 +19,14 @@
         stroke="#7C3AED" stroke-opacity=".22"/>
   <title>Languages across all repos</title>
   <text x="28" y="42" font-family="Georgia,'Times New Roman',serif" font-size="22" fill="#FBFAF6">What it&#8217;s written in</text>
-  <text x="28" y="63" font-family="ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#7C3AED">904 MB ACROSS EVERY REPO, PUBLIC + PRIVATE</text>
+  <text x="28" y="63" font-family="ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#7C3AED">905 MB ACROSS EVERY REPO, PUBLIC + PRIVATE</text>
   <line x1="28" y1="78" x2="472" y2="78" stroke="#3E3658"/>
   <clipPath id="bcL"><rect x="28" y="98" width="444" height="16" rx="8"/></clipPath>
   <g clip-path="url(#bcL)">
-    <rect x="28.0" y="98" width="186.1" height="16" fill="#7C3AED"/>
-    <rect x="214.1" y="98" width="105.8" height="16" fill="#EC4899"/>
-    <rect x="319.9" y="98" width="57.5" height="16" fill="#F59E0B"/>
-    <rect x="377.3" y="98" width="34.7" height="16" fill="#3B82F6"/>
+    <rect x="28.0" y="98" width="186.0" height="16" fill="#7C3AED"/>
+    <rect x="214.0" y="98" width="105.7" height="16" fill="#EC4899"/>
+    <rect x="319.8" y="98" width="57.4" height="16" fill="#F59E0B"/>
+    <rect x="377.2" y="98" width="34.8" height="16" fill="#3B82F6"/>
     <rect x="412.0" y="98" width="28.1" height="16" fill="#06B6D4"/>
     <rect x="440.1" y="98" width="31.9" height="16" fill="#A39BB3"/>
   </g>
