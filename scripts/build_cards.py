@@ -49,6 +49,19 @@ def gh(url, token):
     return json.load(urllib.request.urlopen(req, timeout=30))
 
 
+def owned_repos(token):
+    """Every repo this account owns, page by page. One page stops at 100, and the
+    default listing also mixes in repos owned by other people."""
+    repos, page = [], 1
+    while True:
+        batch = gh("https://api.github.com/user/repos?affiliation=owner&sort=pushed"
+                   f"&per_page=100&page={page}", token)
+        repos += batch
+        if len(batch) < 100:
+            return repos
+        page += 1
+
+
 def gql(query, token):
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -177,7 +190,7 @@ def collect(token):
         years[y] = total
         contributions += total
 
-    repos = gh("https://api.github.com/user/repos?per_page=100&sort=pushed", token)
+    repos = owned_repos(token)
     langs = Counter()
     for r in repos:
         try:
@@ -208,7 +221,7 @@ def collect(token):
 # figures from contributionsCollection) — not that the work disappeared. Keep the
 # larger value so a weak token can never quietly shrink the card.
 MONOTONIC = ("contributions", "contributions_this_year", "commits", "prs",
-             "private_repos", "public_repos", "code_bytes",
+             "code_bytes",
              "longest_streak", "active_days", "tracked_days", "best_day")
 
 
@@ -216,6 +229,12 @@ def merge(fresh, previous):
     if not previous:
         return fresh
     degraded = []
+    # Repo counts may really go down (a repo deleted or made private), so they follow
+    # GitHub, unless the token cannot see private repos at all.
+    if not fresh.get("private_repos") and previous.get("private_repos"):
+        degraded.append("repo counts")
+        for k in ("private_repos", "public_repos"):
+            fresh[k] = previous.get(k, 0)
     for k in MONOTONIC:
         old, new = previous.get(k, 0), fresh.get(k, 0)
         if new < old:

@@ -1,81 +1,85 @@
 {
   "generated": "27 Dec 2026",
-  "contributions": 9201,
-  "contributions_this_year": 8188,
-  "commits": 5512,
+  "contributions": 9228,
+  "contributions_this_year": 8215,
+  "commits": 5633,
   "prs": 633,
-  "private_repos": 98,
-  "public_repos": 6,
+  "private_repos": 111,
+  "public_repos": 5,
   "since": 2023,
-  "code_bytes": 910736981,
+  "code_bytes": 929590199,
   "languages": [
     [
       "PHP",
-      380553636
+      386278512
     ],
     [
       "JavaScript",
-      216845981
+      224801907
     ],
     [
       "Blade",
-      118064764
+      125671179
     ],
     [
       "HTML",
-      70966200
+      71271016
     ],
     [
       "CSS",
-      58121763
+      59180407
     ],
     [
       "Dart",
-      35721246
+      30978164
     ],
     [
       "TypeScript",
-      15290466
+      14694170
     ],
     [
       "SCSS",
-      7497803
+      9593805
     ],
     [
       "C++",
-      1197561
+      804009
     ],
     [
       "C",
-      1195689
+      798041
     ],
     [
       "Kotlin",
-      759951
+      756362
     ],
     [
       "Less",
       734583
     ],
     [
-      "Python",
-      618465
-    ],
-    [
-      "CMake",
-      611162
+      "Java",
+      649479
     ],
     [
       "Vue",
-      554435
+      633628
+    ],
+    [
+      "Python",
+      611652
     ],
     [
       "Hack",
-      466917
+      491378
     ],
     [
       "CoffeeScript",
       418388
+    ],
+    [
+      "CMake",
+      408066
     ],
     [
       "Smarty",
@@ -84,17 +88,13 @@
     [
       "Sass",
       157491
-    ],
-    [
-      "Shell",
-      96819
     ]
   ],
   "years": {
     "2023": 103,
     "2024": 345,
     "2025": 565,
-    "2026": 8188
+    "2026": 8215
   },
   "recent_days": [
     [
@@ -571,7 +571,7 @@
     ],
     [
       "2026-12-26",
-      329
+      348
     ],
     [
       "2026-12-27",
@@ -585,6 +585,6 @@
   "longest_to": "2026-08-15",
   "active_days": 940,
   "tracked_days": 1457,
-  "best_day": 329,
+  "best_day": 348,
   "first_day": "2023-01-01"
 }
