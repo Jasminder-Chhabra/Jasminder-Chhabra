@@ -1,41 +1,41 @@
 {
-  "generated": "27 Dec 2026",
-  "contributions": 9234,
-  "contributions_this_year": 8221,
-  "commits": 5638,
-  "prs": 634,
-  "private_repos": 111,
+  "generated": "28 Dec 2026",
+  "contributions": 9345,
+  "contributions_this_year": 8332,
+  "commits": 5738,
+  "prs": 644,
+  "private_repos": 112,
   "public_repos": 5,
   "since": 2023,
-  "code_bytes": 929757811,
+  "code_bytes": 932891659,
   "languages": [
     [
       "PHP",
-      386416484
+      387302230
     ],
     [
       "JavaScript",
-      224801942
+      225156693
     ],
     [
       "Blade",
-      125700784
+      126118591
     ],
     [
       "HTML",
-      71271016
+      71271996
     ],
     [
       "CSS",
-      59180407
+      59452251
     ],
     [
       "Dart",
-      30978164
+      31654336
     ],
     [
       "TypeScript",
-      14694170
+      15045878
     ],
     [
       "SCSS",
@@ -51,11 +51,15 @@
     ],
     [
       "Kotlin",
-      756362
+      777350
     ],
     [
       "Less",
       734583
+    ],
+    [
+      "Python",
+      701418
     ],
     [
       "Java",
@@ -64,10 +68,6 @@
     [
       "Vue",
       633628
-    ],
-    [
-      "Python",
-      611652
     ],
     [
       "Hack",
@@ -94,13 +94,9 @@
     "2023": 103,
     "2024": 345,
     "2025": 565,
-    "2026": 8221
+    "2026": 8332
   },
   "recent_days": [
-    [
-      "2026-08-30",
-      0
-    ],
     [
       "2026-08-31",
       7
@@ -535,11 +531,11 @@
     ],
     [
       "2026-12-17",
-      264
+      265
     ],
     [
       "2026-12-18",
-      9
+      16
     ],
     [
       "2026-12-19",
@@ -551,7 +547,7 @@
     ],
     [
       "2026-12-21",
-      42
+      47
     ],
     [
       "2026-12-22",
@@ -576,15 +572,19 @@
     [
       "2026-12-27",
       260
+    ],
+    [
+      "2026-12-28",
+      112
     ]
   ],
-  "current_streak": 15,
+  "current_streak": 16,
   "current_streak_from": "2026-12-13",
   "longest_streak": 63,
   "longest_from": "2026-06-14",
   "longest_to": "2026-08-15",
-  "active_days": 940,
-  "tracked_days": 1457,
+  "active_days": 941,
+  "tracked_days": 1458,
   "best_day": 348,
   "first_day": "2023-01-01"
 }
